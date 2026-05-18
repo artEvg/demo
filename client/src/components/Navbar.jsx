@@ -78,13 +78,6 @@ export default function AppNavbar() {
 									to='/dashboard'>
 									Личный кабинет
 								</NavDropdown.Item>
-								{user.role === "admin" && (
-									<NavDropdown.Item
-										as={NavLink}
-										to='/admin'>
-										Админ-панель
-									</NavDropdown.Item>
-								)}
 								<NavDropdown.Divider />
 								<NavDropdown.Item onClick={logout}>Выход</NavDropdown.Item>
 							</NavDropdown>

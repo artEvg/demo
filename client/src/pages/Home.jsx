@@ -49,19 +49,6 @@ export default function Home() {
 					</div>
 				</div>
 			</div>
-
-			<div className='text-center mb-5'>
-				<Link
-					to='/login'
-					className='btn btn-primary btn-lg me-3'>
-					Войти
-				</Link>
-				<Link
-					to='/register'
-					className='btn btn-outline-primary btn-lg'>
-					Зарегистрироваться
-				</Link>
-			</div>
 		</div>
 	)
 }
